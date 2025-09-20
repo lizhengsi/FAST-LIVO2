@@ -13,7 +13,7 @@ which is included as part of this source code package.
 #ifndef IMU_PROCESSING_H
 #define IMU_PROCESSING_H
 
-#include <Eigen/Eigen>
+#include <Eigen/Core>
 #include "common_lib.h"
 #include <condition_variable>
 #include <nav_msgs/Odometry.h>

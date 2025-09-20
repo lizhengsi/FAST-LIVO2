@@ -93,6 +93,8 @@ find_package(catkin REQUIRED COMPONENTS
 
 add_subdirectory(vikit_common)
 
+list(APPEND CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR}/cmake)
+
 # glog
 find_package(Glog REQUIRED)
 include_directories(${GLOG_INCLUDE_DIR})
@@ -142,7 +144,7 @@ target_link_libraries(fastlivo_mapping
   ${catkin_LIBRARIES}
   ${PCL_LIBRARIES}
   ${OpenCV_LIBRARIES}
-  glog::glog
+  glog
   ${GFLAGS_LIBRARIES}
   ${Boost_LIBRARIES}
   vikit_plugin
